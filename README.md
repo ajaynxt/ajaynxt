@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://ajaynxt.com/"><img src="./assets/profile-banner.svg" alt="AJAYNXT — Ideas into experiences. Design, development and digital growth." width="100%"></a>
+**[HOME](https://ajaynxt.com/)　·　[STUDIO](#studio--01)　·　[WORK](#selected-work--02)　·　[MOTION LAB](#the-motion-lab--03)　·　[CONTACT](#working-worldwide--05)**
 
-# Ajay Saini / AJAYNXT
+<a href="https://ajaynxt.com/"><img src="./assets/profile-banner.svg" alt="AJAYNXT — Build your brand. Make it move. Websites, interactive UI/UX, SEO and creative media." width="100%"></a>
 
-**Independent digital studio. Built around design, code and motion.**
+[**Explore selected work ↗**](https://ajaynxt.com/projects.html)　·　[**Discuss your project ↗**](https://wa.me/919929562585)
 
-[Website ↗](https://ajaynxt.com/) · [UI/UX Lab ↗](https://ajaynxt.com/showcase.html) · [LinkedIn ↗](https://www.linkedin.com/in/ajaynxt/) · [Instagram ↗](https://www.instagram.com/ajay_nxt_/) · [WhatsApp ↗](https://wa.me/919929562585)
+[LinkedIn](https://www.linkedin.com/in/ajaynxt/)　/　[Instagram](https://www.instagram.com/ajay_nxt_/)　/　[Email](mailto:ajayx3neha@gmail.com)
 
 </div>
 
