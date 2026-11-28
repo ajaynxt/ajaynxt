@@ -1,23 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="426" viewBox="0 0 1200 426" role="img" aria-labelledby="title desc">
-<title id="title">AJAYNXT — Ideas into experiences</title><desc id="desc">An editorial cream studio interface with an animated orbital wireframe and a small terminal panel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="t d">
+<title id="t">AJAYNXT — Digital experiences that move business forward.</title><desc id="d">Website-style portfolio hero with bold editorial type, a layered desktop and mobile interface, and an animated design orbit.</desc>
 <defs>
-<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf1"/><stop offset="1" stop-color="#e6d4bc"/></linearGradient>
-<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d9b3"/><stop offset=".45" stop-color="#b47e4f"/><stop offset="1" stop-color="#4f3020"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#fbdb9c" stop-opacity=".7"/><stop offset="1" stop-color="#bd8150" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a38262" stroke-opacity=".19"/></pattern>
-<clipPath id="clip"><rect width="1200" height="426" rx="24"/></clipPath>
-<style>
-@media(prefers-reduced-motion:reduce){.orbit,.cursor,.signal{animation:none!important}}
-.orbit{transform-origin:923px 207px;animation:spin 24s linear infinite}.cursor{animation:blink 1.5s step-end infinite}.signal{animation:pulse 3s ease-in-out infinite}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:0}}@keyframes pulse{50%{opacity:.35}}
-</style></defs>
-<g clip-path="url(#clip)"><rect width="1200" height="426" fill="url(#paper)"/><rect x="680" y="0" width="520" height="426" fill="url(#grid)"/><path d="M680 0V426" stroke="#c5ad90"/><circle cx="923" cy="207" r="203" fill="url(#glow)"/>
-<g font-family="Arial,Helvetica,sans-serif"><path d="M0 52H1200M0 376H1200" stroke="#c5ad90"/><circle cx="33" cy="26" r="5" fill="#805333"/><circle cx="49" cy="26" r="5" fill="#c5ad90"/><circle cx="65" cy="26" r="5" fill="#dec7ae"/><text x="88" y="30" font-size="12" font-weight="700" letter-spacing="1.4" fill="#805333">AJAYNXT / STUDIO INTERFACE</text><text x="1168" y="30" text-anchor="end" font-size="11" letter-spacing="1.6" fill="#805333">PROFILE / 01</text>
-<text x="46" y="99" font-size="12" font-weight="700" letter-spacing="2.7" fill="#805333">DESIGNER · DEVELOPER · CREATIVE PARTNER</text>
-<text x="40" y="186" font-size="79" font-weight="800" letter-spacing="-4" fill="#30241d">Ideas into</text><text x="40" y="264" font-size="79" font-weight="800" letter-spacing="-4" fill="#805333">experiences.</text>
-<text x="46" y="308" font-size="18" fill="#6b5140">Web development / Motion / Digital growth</text><text x="46" y="340" font-size="13" fill="#805333" letter-spacing="1.2">AJAY SAINI — INDEPENDENT DIGITAL STUDIO</text>
-<g fill="none" stroke="#98704e" stroke-width="1.2"><circle cx="923" cy="207" r="136"/><ellipse cx="923" cy="207" rx="68" ry="136"/><ellipse cx="923" cy="207" rx="105" ry="136"/><ellipse cx="923" cy="207" rx="136" ry="51"/><ellipse cx="923" cy="207" rx="136" ry="101"/><path d="M787 207h272M923 71v272"/><circle cx="923" cy="207" r="155" stroke-dasharray="2 8" opacity=".65"/></g>
-<g class="orbit"><ellipse cx="923" cy="207" rx="197" ry="66" transform="rotate(-30 923 207)" fill="none" stroke="#805333" stroke-width="2"/><circle cx="1089" cy="109" r="9" fill="url(#metal)" stroke="#fffaf1" stroke-width="3"/><circle cx="760" cy="304" r="4" fill="#805333"/></g>
-<rect x="881" y="165" width="84" height="84" rx="16" transform="rotate(45 923 207)" fill="url(#metal)" stroke="#fff0d9" stroke-width="2"/><text x="923" y="216" text-anchor="middle" font-size="28" font-weight="800" letter-spacing="-1" fill="#fffaf1">NX</text>
-<g transform="translate(1036 283)"><rect width="139" height="65" rx="8" fill="#fffaf1" stroke="#bca387"/><text x="12" y="17" font-size="9" fill="#805333" letter-spacing="1.3">STUDIO.LOG</text><text x="12" y="35" font-size="11" font-family="monospace" fill="#30241d">design → code</text><text x="12" y="51" font-size="11" font-family="monospace" fill="#30241d">→ launch</text><rect class="cursor" x="75" y="43" width="6" height="10" fill="#805333"/></g>
-<circle class="signal" cx="46" cy="401" r="4" fill="#4d7656"/><text x="59" y="405" font-size="11" font-weight="700" letter-spacing="1.4" fill="#805333">OPEN TO REMOTE COLLABORATION</text><text x="1168" y="405" text-anchor="end" font-size="11" letter-spacing="1.5" fill="#805333">INDIA ↔ WORLDWIDE</text></g></g></svg>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffcf6"/><stop offset="1" stop-color="#eadbc8"/></linearGradient>
+<linearGradient id="warm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bf936a"/><stop offset=".45" stop-color="#92603b"/><stop offset="1" stop-color="#4d3021"/></linearGradient>
+<linearGradient id="device" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf2"/><stop offset="1" stop-color="#e8d9c6"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#e9bb87" stop-opacity=".65"/><stop offset="1" stop-color="#e9bb87" stop-opacity="0"/></radialGradient>
+<radialGradient id="ball" cx=".3" cy=".25" r=".8"><stop stop-color="#fff0d8"/><stop offset=".28" stop-color="#d9ae7c"/><stop offset=".65" stop-color="#98633d"/><stop offset="1" stop-color="#47271b"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff1df" stroke-opacity=".1"/></pattern>
+<filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7"><feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#302017" flood-opacity=".32"/></filter>
+<clipPath id="outer"><rect width="1200" height="550" rx="24"/></clipPath><clipPath id="art"><rect x="641" y="82" width="531" height="401" rx="16"/></clipPath>
+<style>.float{animation:float 4s ease-in-out 1}.orbit{transform-origin:904px 276px;animation:orbit 4s ease-out 1}.dot{animation:pulse 2s ease-in-out 2}@keyframes float{50%{transform:translateY(-6px)}}@keyframes orbit{from{transform:rotate(-20deg)}to{transform:rotate(0)}}@keyframes pulse{50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.float,.orbit,.dot{animation:none!important}}</style>
+</defs>
+<g clip-path="url(#outer)" font-family="Arial,Helvetica,sans-serif">
+<rect width="1200" height="550" fill="url(#paper)"/>
+<!-- website navigation -->
+<g transform="translate(29 20)"><rect width="33" height="33" rx="8" fill="#805333"/><text x="16.5" y="22" font-size="13" font-weight="800" text-anchor="middle" fill="#fffaf2">NX</text><text x="44" y="23" font-size="23" font-weight="800" letter-spacing="-1.1" fill="#30241d">AJAY<tspan fill="#805333">NXT</tspan></text></g>
+<text x="600" y="42" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.7" fill="#805333">INDEPENDENT DIGITAL STUDIO</text>
+<circle class="dot" cx="994" cy="37" r="4.5" fill="#457750"/><text x="1007" y="41" font-size="12" font-weight="600" fill="#594435">Available for projects</text><path d="M28 66H1172" stroke="#cdb79d"/>
+<!-- left editorial column -->
+<g transform="translate(36 102)">
+<text x="0" y="15" font-size="12" font-weight="700" letter-spacing="2.5" fill="#805333">AJAY SAINI / CREATIVE DEVELOPER</text>
+<text x="-3" y="96" font-size="75" font-weight="800" letter-spacing="-4.9" fill="#30241d">Build your</text>
+<text x="-3" y="171" font-size="75" font-weight="800" letter-spacing="-4.9" fill="#30241d">brand.</text>
+<text x="-3" y="245" font-size="71" font-weight="800" letter-spacing="-4.5" fill="#805333">Make it move.</text>
+<text x="0" y="288" font-size="17" fill="#665140">Websites, interactive UI/UX, SEO and creative media.</text>
+<text x="0" y="314" font-size="17" fill="#665140">Built for businesses and agencies worldwide.</text>
+<path d="M0 341H560" stroke="#cdb79d"/>
+<text x="0" y="368" font-size="11" font-weight="700" letter-spacing="1.5" fill="#805333">01 / DESIGN</text><text x="165" y="368" font-size="11" font-weight="700" letter-spacing="1.5" fill="#805333">02 / CODE</text><text x="318" y="368" font-size="11" font-weight="700" letter-spacing="1.5" fill="#805333">03 / GROWTH</text>
+</g>
+<!-- hero visual -->
+<g clip-path="url(#art)">
+<rect x="641" y="82" width="531" height="401" fill="url(#warm)"/><rect x="641" y="82" width="531" height="401" fill="url(#grid)"/>
+<circle cx="904" cy="276" r="226" fill="url(#halo)"/>
+<g class="orbit" fill="none" stroke="#f4dab9" stroke-opacity=".5"><ellipse cx="904" cy="276" rx="250" ry="119" transform="rotate(-24 904 276)"/><ellipse cx="904" cy="276" rx="241" ry="93" transform="rotate(30 904 276)"/><circle cx="1125" cy="167" r="6" fill="#ffe3bd" stroke="none"/></g>
+<text x="662" y="108" fill="#fff0dc" font-size="10" letter-spacing="2" font-weight="700">THE DIGITAL STUDIO</text><text x="1153" y="108" text-anchor="end" fill="#fff0dc" font-size="10" letter-spacing="1.4">VISUAL SYSTEM / 01</text>
+<ellipse cx="917" cy="434" rx="211" ry="18" fill="#321b12" opacity=".24"/>
+<g class="float">
+<!-- web browser model -->
+<g filter="url(#shadow)" transform="translate(687 150)"><rect width="365" height="239" rx="13" fill="#4b3021"/><rect x="5" y="5" width="355" height="229" rx="9" fill="url(#device)"/><path d="M5 27H360" stroke="#c9ac8e"/><circle cx="17" cy="16" r="3" fill="#996343"/><circle cx="27" cy="16" r="3" fill="#be986f"/><circle cx="37" cy="16" r="3" fill="#dfc5a8"/><rect x="118" y="10" width="130" height="12" rx="6" fill="#eee0cf"/><text x="183" y="19" font-size="7.5" text-anchor="middle" fill="#805333">ajaynxt.com</text>
+<text x="20" y="46" font-size="9" font-weight="800" fill="#30241d">AJAYNXT</text><text x="340" y="46" font-size="6.5" text-anchor="end" fill="#805333">WORK / STUDIO / CONTACT</text>
+<text x="20" y="83" font-size="25" font-weight="800" letter-spacing="-1.1" fill="#30241d">Crafted for</text><text x="20" y="109" font-size="25" font-weight="800" letter-spacing="-1.1" fill="#805333">the next.</text><rect x="20" y="124" width="110" height="4" rx="2" fill="#b8a38c"/><rect x="20" y="133" width="91" height="4" rx="2" fill="#b8a38c"/><rect x="20" y="147" width="74" height="19" rx="4" fill="#805333"/><text x="57" y="159.5" font-size="7" text-anchor="middle" fill="#fffaf2">Explore work ↗</text>
+<rect x="181" y="58" width="159" height="111" rx="7" fill="#96643e"/><circle cx="261" cy="113" r="40" fill="url(#ball)"/><g fill="none" stroke="#f6d6ab" stroke-opacity=".8"><ellipse cx="261" cy="113" rx="62" ry="23" transform="rotate(-28 261 113)"/><ellipse cx="261" cy="113" rx="24" ry="40" transform="rotate(38 261 113)"/></g><circle cx="314" cy="83" r="3.5" fill="#fff0d0"/><path d="M20 185H340" stroke="#d0b99f"/><g fill="#d7c0a4"><rect x="20" y="195" width="99" height="23" rx="5"/><rect x="130" y="195" width="99" height="23" rx="5"/><rect x="240" y="195" width="100" height="23" rx="5"/></g><g fill="#69412b" font-size="7.5" font-weight="700" text-anchor="middle"><text x="69" y="209">WEB DESIGN</text><text x="179" y="209">MOTION LAB</text><text x="290" y="209">SEO &amp; GROWTH</text></g></g>
+<!-- floating phone -->
+<g transform="translate(1011 202) rotate(6 53 105)" filter="url(#shadow)"><rect width="107" height="211" rx="17" fill="#3c291f"/><rect x="4" y="4" width="99" height="203" rx="13" fill="#f9eddb"/><rect x="38" y="9" width="31" height="5" rx="2.5" fill="#3c291f"/><text x="12" y="30" font-size="8" font-weight="800" fill="#69412b">AJAYNXT</text><rect x="12" y="39" width="83" height="74" rx="6" fill="#805333"/><circle cx="53" cy="76" r="22" fill="url(#ball)"/><ellipse cx="53" cy="76" rx="34" ry="11" transform="rotate(-30 53 76)" stroke="#f6d5ae" fill="none"/><text x="12" y="132" font-size="12" font-weight="800" fill="#30241d">Make it</text><text x="12" y="146" font-size="12" font-weight="800" fill="#805333">move.</text><rect x="12" y="155" width="70" height="3" rx="1.5" fill="#b49a7d"/><rect x="12" y="162" width="55" height="3" rx="1.5" fill="#b49a7d"/><rect x="12" y="174" width="83" height="19" rx="5" fill="#805333"/><text x="53" y="186" font-size="7.5" fill="#fffaf2" text-anchor="middle">VIEW PROJECT</text></g>
+<!-- independent UI tiles -->
+<g transform="translate(663 345)" filter="url(#shadow)"><rect width="133" height="70" rx="9" fill="#fff9ee"/><text x="12" y="18" fill="#805333" font-size="9" letter-spacing="1" font-weight="700">MOTION.LAB</text><path d="M12 55C31 55 27 28 49 34S72 56 91 39 111 24 121 26" fill="none" stroke="#805333" stroke-width="2"/><circle cx="121" cy="26" r="3" fill="#805333"/></g>
+<g transform="translate(1043 121)" filter="url(#shadow)"><rect width="110" height="53" rx="9" fill="#fff9ee"/><text x="11" y="18" fill="#805333" font-size="9" font-weight="700">RESPONSIVE UI</text><g fill="none" stroke="#805333" stroke-width="1.6"><rect x="11" y="27" width="30" height="16" rx="2"/><rect x="49" y="27" width="20" height="16" rx="2"/><rect x="77" y="26" width="10" height="18" rx="2"/></g></g>
+</g>
+<text x="663" y="464" font-size="10" letter-spacing="1.5" fill="#f4dfc9">DESIGN / CODE / EXPERIENCE</text><text x="1153" y="464" font-size="10" letter-spacing="1.2" fill="#f4dfc9" text-anchor="end">AJAYNXT LAB</text>
+</g>
+<!-- global footer ribbon -->
+<path d="M28 499H1172" stroke="#cdb79d"/><circle cx="36" cy="524" r="4" fill="#805333"/><text x="50" y="528" font-size="11" font-weight="700" letter-spacing="1.3" fill="#805333">BASED IN INDIA · WORKING WORLDWIDE</text><text x="1168" y="528" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1.3" fill="#805333">AJAYNXT.COM / EXPLORE THE STUDIO</text>
+</g></svg>
