@@ -14,7 +14,7 @@
 <g clip-path="url(#outer)" font-family="Arial,Helvetica,sans-serif">
 <rect width="1200" height="550" fill="url(#paper)"/>
 <!-- website navigation -->
-<g transform="translate(29 20)"><text x="0" y="25" font-size="29" font-weight="800" letter-spacing="-1.4" fill="#382820">AJAY<tspan fill="#BC7953">NXT</tspan></text></g>
+<g transform="translate(29 20)"><g transform="scale(.145) translate(-97 -112)"><path fill="#422d20" d="M175.5 112H210L266 195L193.5 147L151.5 225H185.5L216.5 259H97Z"/><path fill="#BC7953" d="M332 125V259H285L230 222V259L197.5 225V159L296 225V156.5H274Z"/></g><text x="43" y="25" font-size="29" font-weight="800" letter-spacing="-1.4" fill="#382820">AJAY<tspan fill="#BC7953">NXT</tspan></text></g>
 <text x="600" y="42" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.7" fill="#805333">INDEPENDENT DIGITAL STUDIO</text>
 <circle class="dot" cx="994" cy="37" r="4.5" fill="#457750"/><text x="1007" y="41" font-size="12" font-weight="600" fill="#594435">Available for projects</text><path d="M28 66H1172" stroke="#cdb79d"/>
 <!-- left editorial column -->
