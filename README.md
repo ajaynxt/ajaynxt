@@ -2,7 +2,7 @@
 
 **[HOME](https://ajaynxt.com/)　·　[STUDIO](#studio--01)　·　[WORK](#selected-work--02)　·　[MOTION LAB](#the-motion-lab--03)　·　[CONTACT](#working-worldwide--05)**
 
-<a href="https://ajaynxt.com/"><img src="./assets/profile-banner.svg" alt="AJAYNXT — Build your brand. Make it move. Websites, interactive UI/UX, SEO and creative media." width="100%"></a>
+<a href="https://ajaynxt.com/"><picture><source media="(max-width: 600px)" srcset="./assets/profile-hero-mobile.svg"><img src="./assets/profile-banner.svg" alt="AJAYNXT — Build your brand. Make it move. Websites, interactive UI/UX, SEO and creative media." width="100%"></picture></a>
 
 [**Explore selected work ↗**](https://ajaynxt.com/projects.html)　·　[**Discuss your project ↗**](https://wa.me/919929562585)
 
